@@ -57,7 +57,7 @@
     "dotenv": "^16.4.5",
     "ignore": "^7.0.5",
     "picocolors": "^1.0.0",
-    "tar": "^7.4.3"
+    "tar": "^8.0.2"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",
